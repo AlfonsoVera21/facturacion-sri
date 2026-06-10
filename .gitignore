@@ -1,0 +1,88 @@
+# Build Folders
+bin/
+obj/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Visual Studio cache files
+.vs/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Local History for JetBrains Rider
+.idea/
+*.sln.iml
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+*.sln.iml
+.idea/
+
+# SQL Server LocalDB
+*.mdf
+*.ldf
+
+# Azure Web App publish settings
+.publishsettings
+
+# User-specific files
+*.swp
+*.tmp
+*.temp
+
+# LINQPad
+*.linq
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# macOS
+.DS_Store
+
+# Docker
+docker-compose.override.yml
+*.env
+
+# Entity Framework Migrations
+Migrations/FacturacionSri.Infrastructure/Migrations/*Designer.cs
+Migrations/FacturacionSri.Infrastructure/Migrations/*Snapshot.cs
+
+# Logs
+*.log
+
+# App secrets
+appsettings.Development.json
+appsettings.*.json
+
+# Optional: ignore publish output
+wwwroot/**/published
+
+# JetBrains Rider stuff
+.idea/
+*.sln.iml
+
+# dotnet tool manifest
+.tools/**
+
+# Backup files
+*~
+*.bak
+*.orig
+*.tmp
